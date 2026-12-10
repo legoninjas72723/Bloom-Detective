@@ -1,6 +1,6 @@
 // Bloom Detective service worker: lets the app open offline once it has been loaded.
 // Change CACHE (for example to bloom-detective-v2) whenever you update the files.
-const CACHE = 'bloom-detective-v1';
+const CACHE = 'bloom-detective-v2';
 const FILES = ['./', 'index.html', 'manifest.webmanifest',
   'icons/favicon-32.png', 'icons/apple-touch-icon.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'];
 
